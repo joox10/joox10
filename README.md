@@ -64,8 +64,8 @@ I enjoy turning ideas into practical projects, exploring new technologies, and c
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joox10&show_icons=true&theme=transparent&hide_border=true&title_color=F5F5F7&text_color=9CA3AF&icon_color=F5F5F7" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joox10&layout=compact&theme=transparent&hide_border=true&title_color=F5F5F7&text_color=9CA3AF" alt="Most used programming languages" />
+<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+<img height="165" src="./profile/top-langs.svg" alt="Most used programming languages" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=joox10&theme=transparent&hide_border=true&ring=F5F5F7&fire=F5F5F7&currStreakLabel=F5F5F7&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub contribution streak" />
 
