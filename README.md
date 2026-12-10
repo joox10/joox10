@@ -1,63 +1,91 @@
-<div align="center">
+ <div align="center">
 
 <!-- Monochrome Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F5F5F7&center=true&vCenter=true&width=620&lines=Abdulrahman+Hassan+(joox.10);Node.js+%26+Full-Stack+Web+Developer;Discord+Systems%2C+Automation+%26+Browser+Scripts" alt="Header" />
-
-<p align="center">
-  <a href="https://joox.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-joox.is--a.dev-161617?style=flat-square&logo=googlechrome&logoColor=F5F5F7" /></a>
-  <a href="https://joox.is-a.dev/p"><img src="https://img.shields.io/badge/Updates_%26_Posts-joox.is--a.dev%2Fp-1D1D1F?style=flat-square&logo=rss&logoColor=F5F5F7" /></a>
-  <a href="https://guns.lol/j.10"><img src="https://img.shields.io/badge/Links-guns.lol%2Fj.10-161617?style=flat-square&logo=linktree&logoColor=F5F5F7" /></a>
-  <a href="https://discord.com/users/1254423369164525690"><img src="https://img.shields.io/badge/Discord-joox.10-1D1D1F?style=flat-square&logo=discord&logoColor=F5F5F7" /></a>
-</p>
-
-</div>
-
----
-
-### Featured Projects
-
-| Project | Description | Environment / Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **HOPBot** | Comprehensive all-in-one Discord system bot engineered with full prefix command support, server management, and modular utilities. | `Node.js` `discord.js` `Prefix Commands` | ![In Development](https://img.shields.io/badge/In_Development-161617?style=flat-square&labelColor=1D1D1F&color=E5E5EA) |
-| **EverStream** | Automation script that switches your Discord account status to Streaming mode while simultaneously connecting you to a voice channel. | `JavaScript` `Discord Gateway / RPC` | ![Active](https://img.shields.io/badge/Active-161617?style=flat-square&labelColor=1D1D1F&color=F5F5F7) |
-| **discord_tool** | Collection of custom Discord client scripts designed to run seamlessly inside Tampermonkey or directly via the browser console. | `JavaScript` `Tampermonkey` `DevTools Console` | ![Maintained](https://img.shields.io/badge/Maintained-161617?style=flat-square&labelColor=1D1D1F&color=F5F5F7) |
-
-> Explore latest releases, scripts, and project updates at **[joox.is-a.dev/p](https://joox.is-a.dev/p)**
-
----
-
-### Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-161617?style=for-the-badge&logo=javascript&logoColor=F5F5F7)
-![Node.js](https://img.shields.io/badge/Node.js-1D1D1F?style=for-the-badge&logo=nodedotjs&logoColor=F5F5F7)
-![Discord.js](https://img.shields.io/badge/Discord.js-161617?style=for-the-badge&logo=discord&logoColor=F5F5F7)
-![HTML5](https://img.shields.io/badge/HTML5-1D1D1F?style=for-the-badge&logo=html5&logoColor=F5F5F7)
-![CSS3](https://img.shields.io/badge/CSS3-161617?style=for-the-badge&logo=css3&logoColor=F5F5F7)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D1D1F?style=for-the-badge&logo=postgresql&logoColor=F5F5F7)
-![Supabase](https://img.shields.io/badge/Supabase-161617?style=for-the-badge&logo=supabase&logoColor=F5F5F7)
-![MongoDB](https://img.shields.io/badge/MongoDB-1D1D1F?style=for-the-badge&logo=mongodb&logoColor=F5F5F7)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-161617?style=for-the-badge&logo=cloudflare&logoColor=F5F5F7)
-![Firebase](https://img.shields.io/badge/Firebase-1D1D1F?style=for-the-badge&logo=firebase&logoColor=F5F5F7)
-
-</div>
-
----
-
-### Analytics & Contribution Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joox10&show_icons=true&bg_color=161617&title_color=F5F5F7&text_color=E5E5EA&icon_color=F5F5F7&border_color=2C2C2E&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joox10&layout=compact&bg_color=161617&title_color=F5F5F7&text_color=E5E5EA&border_color=2C2C2E&hide_border=false" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=joox10&background=161617&border=2C2C2E&stroke=2C2C2E&ring=F5F5F7&fire=F5F5F7&currStreakNum=F5F5F7&sideNums=E5E5EA&currStreakLabel=F5F5F7&sideLabels=E5E5EA&dates=8E8E93" alt="GitHub Streak" />
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F5F5F7&center=true&vCenter=true&width=700&lines=Abdulrahman+Hassan+(joox.10);Discord+Bot+Developer;Web+Developer+%26+Designer;Building+Projects+with+Code+%26+Creativity" alt="Typing SVG" />
 
 <br/>
 
+**Developer • Programmer • Designer**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-joox.is--a.dev-F5F5F7?style=for-the-badge&logo=googlechrome&logoColor=black)](https://joox.is-a.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-joox10-181717?style=for-the-badge&logo=github)](https://github.com/joox10)
+[![Discord](https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1254423369164525690)
+
+</div>
+
+---
+
+## About Me
+
+I'm Abdulrahman, a developer interested in building Discord bots, web applications, and creative digital projects.
+
+I enjoy turning ideas into practical projects, exploring new technologies, and continuously improving my development skills.
+
+- Developing Discord bots and automation systems.
+- Building modern websites and web applications.
+- Interested in AI integrations and creative solutions.
+- Focused on clean code, functionality, and user experience.
+
+## Featured Projects
+
+| Project | Description | Status |
+|---|---|---|
+| [**HOPBot**](https://github.com/joox10/hop-bot) | A feature-rich Discord bot for server management, moderation, advanced ticketing, cases, logging, giveaways, protection, and more. | Completed · Ongoing Updates |
+| [**Yuki Bot**](https://github.com/joox10/yuki-bot) | An AI-powered Discord chatbot using Google Gemini, with image understanding, web search, multi-provider AI support, and a web dashboard for server configuration. | Development |
+| [**Orderly Bot**](https://github.com/joox10/orderly-bot) | A Discord sales and ticketing system featuring product rooms, order and support tickets, customer ratings, warnings, reports, and HTML transcripts. | Development |
+| [**EverStream**](https://github.com/joox10) | Explore my other projects and experiments on GitHub. | Projects |
+| [**discord_tool**](https://github.com/joox10) | Discord-related tools and development experiments. | Projects |
+
+## Tech Stack
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/joox10/joox10/output/github-snake-dark.svg" alt="Contribution Snake" />
+
+**Languages & Development**
+
+<img src="https://skillicons.dev/icons?i=js,nodejs,html,css" />
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=discordjs,mongodb,git,github,vscode,cloudflare" />
+
+**AI & Services**
+
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+
+</div>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joox10&show_icons=true&theme=transparent&hide_border=true&title_color=F5F5F7&text_color=9CA3AF&icon_color=F5F5F7" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joox10&layout=compact&theme=transparent&hide_border=true&title_color=F5F5F7&text_color=9CA3AF" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=joox10&theme=transparent&hide_border=true&ring=F5F5F7&fire=F5F5F7&currStreakLabel=F5F5F7&sideLabels=9CA3AF&dates=9CA3AF" />
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/joox10/joox10/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+## Find Me Around the Web
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-joox.is--a.dev-F5F5F7?style=flat-square&logo=googlechrome&logoColor=black)](https://joox.is-a.dev)
+[![Posts](https://img.shields.io/badge/Posts-Read_More-181717?style=flat-square&logo=readme&logoColor=white)](https://joox.is-a.dev/p)
+[![Links](https://img.shields.io/badge/Links-joox.10-555555?style=flat-square&logo=linktree&logoColor=white)](https://guns.lol/j.10)
+[![Discord](https://img.shields.io/badge/Discord-joox.10-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1254423369164525690)
+
+<br/>
+
+*Building things, learning every day, and turning ideas into reality.*
+
 </div>
