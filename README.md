@@ -7,9 +7,9 @@
 
 **Developer · Programmer · Designer**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-joox.is--a.dev-F5F5F7?style=for-the-badge&logo=googlechrome&logoColor=black)](https://joox.is-a.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-joox10-181717?style=for-the-badge&logo=github)](https://github.com/joox10)
-[![Discord](https://img.shields.io/badge/Discord-joox.10-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1254423369164525690)
+[[https://img.shields.io/badge/Portfolio-joox.is--a.dev-F5F5F7?style=for-the-badge&logo=googlechrome&logoColor=black]](https://joox.is-a.dev)
+[[https://img.shields.io/badge/GitHub-joox10-181717?style=for-the-badge&logo=github]](https://github.com/joox10)
+[[https://img.shields.io/badge/Discord-joox.10-5865F2?style=for-the-badge&logo=discord&logoColor=white]](https://discord.com/users/1254423369164525690)
 
 </div>
 
@@ -30,11 +30,11 @@ I enjoy turning ideas into practical projects, exploring new technologies, and c
 
 | Project | Description | Environment / Stack | Status |
 | :--- | :--- | :--- | :--- |
-| [**HOPBot**](https://github.com/joox10/hop-bot) | A feature-rich Discord management bot with advanced ticketing, moderation, case management, server logs, giveaways, protection systems, and bilingual support. | `Node.js` `discord.js v14` `MongoDB` | Completed · Ongoing Updates |
-| [**Yuki Bot**](https://github.com/joox10/yuki-bot) | An AI-powered Discord chatbot using Google Gemini, with natural conversations, image understanding, optional web search, multi-provider AI support, and a web dashboard for server configuration. | `Node.js` `discord.js v14` `Gemini` | Active Development |
-| [**Orderly Bot**](https://github.com/joox10/orderly-bot) | A Discord sales and ticketing system featuring product rooms, order and support tickets, customer ratings, warnings, reports, and searchable HTML transcripts. | `Node.js 20+` `discord.js v14` `MongoDB` | Active Development |
-| [**EverStream**](https://github.com/joox10/EverStream) | A Discord automation script that switches account status to Streaming mode and connects to a voice channel. | `JavaScript` `Discord RPC / Gateway` | Project |
-| [**discord_tool**](https://github.com/joox10/discord_tool) | A collection of Discord client-side scripts and utilities for Tampermonkey and browser developer tools. | `JavaScript` `Tampermonkey` `Browser DevTools` | Project |
+| **HOPBot** *(Private)* | A feature-rich Discord management bot with advanced ticketing, moderation, case management, server logs, giveaways, protection systems, and bilingual support. | `Node.js` `discord.js v14` `MongoDB` | Completed · Ongoing Updates |
+| **Yuki Bot** *(Private)* | An AI-powered Discord chatbot using Google Gemini, with natural conversations, image understanding, optional web search, multi-provider AI support, and a web dashboard for server configuration. | `Node.js` `discord.js v14` `Gemini` | Active Development |
+| **Orderly Bot** *(Private)* | A Discord sales and ticketing system featuring product rooms, order and support tickets, customer ratings, warnings, reports, and searchable HTML transcripts. | `Node.js 20+` `discord.js v14` `MongoDB` | Active Development |
+| [**discord-voice-streamer**](https://github.com/joox10/discord-voice-streamer) | A Discord script that sets streaming presence and connects to a voice channel. | `JavaScript` `Discord RPC / Gateway` | Public |
+| [**discord-scripts**](https://github.com/joox10/discord-scripts) | A collection of Discord scripts, snippets, and client-side utility tools for browser developer tools and Node.js. | `JavaScript` `Browser DevTools` | Public |
 
 > Explore more releases, tools, and development updates on **[joox.is-a.dev/p](https://joox.is-a.dev/p)**.
 
@@ -85,10 +85,10 @@ I enjoy turning ideas into practical projects, exploring new technologies, and c
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-joox.is--a.dev-F5F5F7?style=flat-square&logo=googlechrome&logoColor=black)](https://joox.is-a.dev)
-[![Posts](https://img.shields.io/badge/Posts-Read_More-181717?style=flat-square&logo=readme&logoColor=white)](https://joox.is-a.dev/p)
-[![Links](https://img.shields.io/badge/Links-joox.10-555555?style=flat-square&logo=linktree&logoColor=white)](https://guns.lol/j.10)
-[![Discord](https://img.shields.io/badge/Discord-joox.10-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1254423369164525690)
+[[https://img.shields.io/badge/Website-joox.is--a.dev-F5F5F7?style=flat-square&logo=googlechrome&logoColor=black]](https://joox.is-a.dev)
+[[https://img.shields.io/badge/Posts-Read_More-181717?style=flat-square&logo=readme&logoColor=white]](https://joox.is-a.dev/p)
+[[https://img.shields.io/badge/Links-joox.10-555555?style=flat-square&logo=linktree&logoColor=white]](https://guns.lol/j.10)
+[[https://img.shields.io/badge/Discord-joox.10-5865F2?style=flat-square&logo=discord&logoColor=white]](https://discord.com/users/1254423369164525690)
 
 <br />
 
