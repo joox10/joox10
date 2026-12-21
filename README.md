@@ -7,9 +7,11 @@
 
 **Developer · Programmer · Designer**
 
-[[https://img.shields.io/badge/Portfolio-joox.is--a.dev-F5F5F7?style=for-the-badge&logo=googlechrome&logoColor=black]](https://joox.is-a.dev)
-[[https://img.shields.io/badge/GitHub-joox10-181717?style=for-the-badge&logo=github]](https://github.com/joox10)
-[[https://img.shields.io/badge/Discord-joox.10-5865F2?style=for-the-badge&logo=discord&logoColor=white]](https://discord.com/users/1254423369164525690)
+<br />
+
+<a href="https://joox.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-joox.is--a.dev-F5F5F7?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+<a href="https://github.com/joox10"><img src="https://img.shields.io/badge/GitHub-joox10-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://discord.com/users/1254423369164525690"><img src="https://img.shields.io/badge/Discord-joox.10-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 </div>
 
@@ -85,12 +87,12 @@ I enjoy turning ideas into practical projects, exploring new technologies, and c
 
 <div align="center">
 
-[[https://img.shields.io/badge/Website-joox.is--a.dev-F5F5F7?style=flat-square&logo=googlechrome&logoColor=black]](https://joox.is-a.dev)
-[[https://img.shields.io/badge/Posts-Read_More-181717?style=flat-square&logo=readme&logoColor=white]](https://joox.is-a.dev/p)
-[[https://img.shields.io/badge/Links-joox.10-555555?style=flat-square&logo=linktree&logoColor=white]](https://guns.lol/j.10)
-[[https://img.shields.io/badge/Discord-joox.10-5865F2?style=flat-square&logo=discord&logoColor=white]](https://discord.com/users/1254423369164525690)
+<a href="https://joox.is-a.dev"><img src="https://img.shields.io/badge/Website-joox.is--a.dev-F5F5F7?style=flat-square&logo=googlechrome&logoColor=black" alt="Website" /></a>
+<a href="https://joox.is-a.dev/p"><img src="https://img.shields.io/badge/Posts-Read_More-181717?style=flat-square&logo=readme&logoColor=white" alt="Posts" /></a>
+<a href="https://guns.lol/j.10"><img src="https://img.shields.io/badge/Links-joox.10-555555?style=flat-square&logo=linktree&logoColor=white" alt="Links" /></a>
+<a href="https://discord.com/users/1254423369164525690"><img src="https://img.shields.io/badge/Discord-joox.10-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 
-<br />
+<br /><br />
 
 *Building things, learning every day, and turning ideas into reality.*
 
