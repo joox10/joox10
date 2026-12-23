@@ -10,6 +10,8 @@
 <br />
 
 <a href="https://joox.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-joox.is--a.dev-F5F5F7?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+<a href="https://joox.is-a.dev/p"><img src="https://img.shields.io/badge/Posts-Read_More-181717?style=for-the-badge&logo=readme&logoColor=white" alt="Posts" /></a>
+<a href="https://guns.lol/j.10"><img src="https://img.shields.io/badge/Links-joox.10-555555?style=for-the-badge&logo=linktree&logoColor=white" alt="Links" /></a>
 <a href="https://github.com/joox10"><img src="https://img.shields.io/badge/GitHub-joox10-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <a href="https://discord.com/users/1254423369164525690"><img src="https://img.shields.io/badge/Discord-joox.10-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
@@ -30,9 +32,18 @@ I enjoy turning ideas into practical projects, exploring new technologies, and c
 
 ## Featured Projects
 
+### HOP-Bot
+
+A Discord management bot in Arabic and English: tickets, moderation and cases, logs, giveaways, welcome and role panels, and protection.
+
+<a href="https://bit.ly/invite-hop"><img src="https://img.shields.io/badge/Add_to_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Add HOP-Bot to Discord" /></a>
+<a href="https://hop-bot.vercel.app"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="HOP-Bot website" /></a>
+<a href="https://discord.gg/vZhRwJbwnh"><img src="https://img.shields.io/badge/Support_Server-38BDF8?style=for-the-badge&logo=discord&logoColor=white" alt="HOP-Bot support server" /></a>
+
+### More Projects
+
 | Project | Description | Environment / Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **HOPBot** *(Private)* | A feature-rich Discord management bot with advanced ticketing, moderation, case management, server logs, giveaways, protection systems, and bilingual support. | `Node.js` `discord.js v14` `MongoDB` | Completed · Ongoing Updates |
 | **Yuki Bot** *(Private)* | An AI-powered Discord chatbot using Google Gemini, with natural conversations, image understanding, optional web search, multi-provider AI support, and a web dashboard for server configuration. | `Node.js` `discord.js v14` `Gemini` | Active Development |
 | **Orderly Bot** *(Private)* | A Discord sales and ticketing system featuring product rooms, order and support tickets, customer ratings, warnings, reports, and searchable HTML transcripts. | `Node.js 20+` `discord.js v14` `MongoDB` | Active Development |
 | [**discord-voice-streamer**](https://github.com/joox10/discord-voice-streamer) | A Discord script that sets streaming presence and connects to a voice channel. | `JavaScript` `Discord RPC / Gateway` | Public |
@@ -83,16 +94,7 @@ I enjoy turning ideas into practical projects, exploring new technologies, and c
 
 ---
 
-## Find Me Around the Web
-
 <div align="center">
-
-<a href="https://joox.is-a.dev"><img src="https://img.shields.io/badge/Website-joox.is--a.dev-F5F5F7?style=flat-square&logo=googlechrome&logoColor=black" alt="Website" /></a>
-<a href="https://joox.is-a.dev/p"><img src="https://img.shields.io/badge/Posts-Read_More-181717?style=flat-square&logo=readme&logoColor=white" alt="Posts" /></a>
-<a href="https://guns.lol/j.10"><img src="https://img.shields.io/badge/Links-joox.10-555555?style=flat-square&logo=linktree&logoColor=white" alt="Links" /></a>
-<a href="https://discord.com/users/1254423369164525690"><img src="https://img.shields.io/badge/Discord-joox.10-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-
-<br /><br />
 
 *Building things, learning every day, and turning ideas into reality.*
 
